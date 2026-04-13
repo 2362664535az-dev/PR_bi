@@ -1,0 +1,5 @@
+# 忽略根目录下的 data 文件夹及其所有内容
+/data/
+__pycache__/
+outputs/
+*.pyc
